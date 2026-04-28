@@ -21,7 +21,7 @@ grades:
     description: |
       Imports respect the architecture invariants in docs/architecture.md.
       Measured by the architecture structural test.
-    threshold: 1.0  # any violation = refactor candidate
+    threshold: 1.0 # any violation = refactor candidate
     fixer: /gc-refactor boundary
 
   test_coverage:

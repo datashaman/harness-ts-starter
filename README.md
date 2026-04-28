@@ -1,9 +1,9 @@
 # harness-template
 
-A polyglot starting point for building software *with* coding agents (Claude Code, Codex, and friends) instead of around them. Embodies the harness-engineering principles described by [OpenAI](https://openai.com/index/harness-engineering/) and [Martin Fowler](https://martinfowler.com/articles/harness-engineering.html):
+A polyglot starting point for building software _with_ coding agents (Claude Code, Codex, and friends) instead of around them. Embodies the harness-engineering principles described by [OpenAI](https://openai.com/index/harness-engineering/) and [Martin Fowler](https://martinfowler.com/articles/harness-engineering.html):
 
-- **Feedforward guides** — agent-readable docs that steer behavior *before* it acts.
-- **Feedback sensors** — fast deterministic checks plus slower inferential reviews that catch drift *after* it acts.
+- **Feedforward guides** — agent-readable docs that steer behavior _before_ it acts.
+- **Feedback sensors** — fast deterministic checks plus slower inferential reviews that catch drift _after_ it acts.
 - **Garbage collection** — scheduled background agents that open small, automergeable refactor PRs against quality grades.
 
 ## Layout

@@ -13,16 +13,16 @@ The harness is the set of guides and sensors that keep the codebase legible to b
 
 Run on every change. If any fail, the PR doesn't land.
 
-| Sensor              | What it checks                                  | Where it lives                  |
-|---------------------|-------------------------------------------------|---------------------------------|
-| Format              | Style, layout                                   | `stacks/*/format`               |
-| Lint                | Code smells, unused symbols                     | `stacks/*/lint`                 |
-| Type check          | Type correctness                                | `stacks/*/typecheck`            |
-| Unit + integration  | Behavior                                        | `stacks/*/test`                 |
-| Architecture        | Module-boundary invariants                      | `stacks/*/checks/architecture.*`|
-| Policy              | Cross-cutting rules (semgrep)                   | `harness/policies/`             |
-| Dead code           | Unused exports / files                          | `stacks/*/deadcode`             |
-| Dependency security | Known CVEs in dependencies                      | `stacks/*/audit`                |
+| Sensor              | What it checks                | Where it lives                   |
+| ------------------- | ----------------------------- | -------------------------------- |
+| Format              | Style, layout                 | `stacks/*/format`                |
+| Lint                | Code smells, unused symbols   | `stacks/*/lint`                  |
+| Type check          | Type correctness              | `stacks/*/typecheck`             |
+| Unit + integration  | Behavior                      | `stacks/*/test`                  |
+| Architecture        | Module-boundary invariants    | `stacks/*/checks/architecture.*` |
+| Policy              | Cross-cutting rules (semgrep) | `harness/policies/`              |
+| Dead code           | Unused exports / files        | `stacks/*/deadcode`              |
+| Dependency security | Known CVEs in dependencies    | `stacks/*/audit`                 |
 
 Run all of them locally with `./scripts/harness-check.sh`.
 

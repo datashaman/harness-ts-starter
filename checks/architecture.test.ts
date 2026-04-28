@@ -3,8 +3,7 @@
  * docs/architecture.md are violated. Run as part of `npm test`.
  */
 import { describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
-import { globSync } from "node:fs";
+import { readFileSync, globSync } from "node:fs";
 import { join } from "node:path";
 
 type Layer = "core" | "adapters" | "app" | "interface";
@@ -28,9 +27,7 @@ describe("architecture invariants", () => {
     if (!layer) continue;
     it(`${file} only imports allowed layers`, () => {
       const src = readFileSync(join(process.cwd(), file), "utf8");
-      const imports = [...src.matchAll(/from\s+["']([^"']+)["']/g)].map(
-        (m) => m[1]!,
-      );
+      const imports = [...src.matchAll(/from\s+["']([^"']+)["']/g)].map((m) => m[1]!);
       for (const spec of imports) {
         const target = spec.match(/@(core|adapters|app|interface)\b/);
         if (!target) continue;
